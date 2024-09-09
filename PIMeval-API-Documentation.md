@@ -60,11 +60,58 @@ PIMeval provides a single public header for PIM benchmark application developmen
 
 ### PIM Computation
 
+Arithmetic
 * `pimAdd`
 * `pimSub`
 * `pimMul`
 * `pimDiv`
-* ...
+* `pimAbs`
+* `pimMin`
+* `pimMax`
+* `pimAddScalar`
+* `pimSubScalar`
+* `pimMulScalar`
+* `pimDivScalar`
+* `pimAbsScalar`
+* `pimMinScalar`
+* `pimMaxScalar`
+
+Bitwise
+* `pimAnd`
+* `pimOr`
+* `pimXor`
+* `pimXnor`
+* `pimAndScalar`
+* `pimOrScalar`
+* `pimXorScalar`
+* `pimXnorScalar`
+* `pimShiftBitsRight`
+* `pimShiftBitsLeft`
+* `pimPopCount`
+
+Relational
+* `pimGT`
+* `pimLT`
+* `pimEQ`
+* `pimGTScalar`
+* `pimLTScalar`
+* `pimEQScalar`
+
+Reduction sum
+* `pimRedSumInt`
+* `pimRedSumUInt`
+* `pimRedSumRangedInt`
+* `pimRedSumRangedUInt`
+
+Broadcast
+* `pimBroadcastInt`
+* `pimBroadcastUInt`
+
+Element-wise shift/rotate
+* `pimRotateElementsRight`
+* `pimRotateElementsLeft`
+* `pimShiftElementsRight`
+* `pimShiftElementsLeft`
 
 ## Micro-ops Simulation APIs
 
