@@ -1,4 +1,5 @@
 <!-- Please keep this page title as Home -->
+# PIMeval-PIMbench
 
 Welcome to the PIMeval-PIMbench wiki! This wiki provides comprehensive documentation, including setup instructions, usage guidelines, architecture overview, and more.
 
