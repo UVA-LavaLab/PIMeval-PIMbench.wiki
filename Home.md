@@ -1,15 +1,24 @@
 <!-- Please keep this page title as Home -->
 # PIMeval-PIMbench
 
-Welcome to the PIMeval-PIMbench wiki! This wiki provides comprehensive documentation, including setup instructions, usage guidelines, architecture overview, and more.
+Welcome to the PIMeval-PIMbench wiki!
 
 ## Overview
-PIMeval-PIMbench is a PIM simulator and benchmark suite designed for evaluating Processing in Memory (PIM). The simulator supports multiple PIM architectures and provides a performance and energy modeling.
 
-## Table of Contents
-- [Getting Started](Getting-Started)
-- [Contribution Guideline](Contribution-Guideline)
-- [PIMbench Application List](PIMbench-Application-List)
-- [PIMbench Developer Guide](PIMbench-Developer-Guide)
-- [PIMeval API Documentation](PIMeval-API-Documentation)
-- [PIMeval Developer Guide](PIMeval-Developer-Guide)
+PIMeval-PIMbench is a simulator framework and a benchmark suite designed for evaluating PIM (Processing-in-Memory) architectures. PIMeval simulator supports multiple PIM architectures and provides performance and energy modeling.
+
+## Navigation
+
+To get started and run demos, please see:
+* [Getting Started](Getting-Started)
+
+To read more information about PIMeval and PIMbench:
+* [PIMeval Simulator](PIMeval-Simulator)
+* [PIMbench Application List](PIMbench-Application-List)
+* [PIM Architectures](PIM-Architectures)
+
+For PIM simulator and benchmark developers:
+* [Contribution Guideline](Contribution-Guideline)
+* [PIMeval API Documentation](PIMeval-API-Documentation)
+* [PIMbench Developer Guide](PIMbench-Developer-Guide)
+* [PIMeval Developer Guide](PIMeval-Developer-Guide)
