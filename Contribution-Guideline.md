@@ -1,8 +1,8 @@
-## Release Management
+### Release Management
 * Will create release tags once reaching stable milestones
 
 
-## Branch Management
+### Branch Management
 * Main branch
   * In this PIMeval-PIMbench repo, the `main` branch is the stable branch with tight code control. Developers need to submit pull requests (PRs) and get code review approval before check in to this branch. All check-ins to main branch need to be well tested.
 * Development branches
@@ -29,3 +29,6 @@
 * If your PR addresses a specific issue, be sure to reference it in the description (e.g., “Fixes #123”).
 * Make sure to test your changes and, if applicable, add or update any relevant tests to ensure coverage.
 * Review your code for style and consistency with the coding standards before submitting the PR.
+
+### Github Tips
+* Code conflict merging is common and important. When seeing a code conflict, please make sure to merge code properly without breaking others' work.
