@@ -1,10 +1,4 @@
-(more architectures and details to be added)
-
-## Fulcrum
-
-## DRISA
-
-## SIMDRAM
-
-## BLIMP
-
+Currently, PIMeval supports three different PIM architectures:
+* Subarray-level bit-serial (DRAM-AP)
+* Subarra-level bit-parallel (Fulcrum)
+* Bank-level bit-parallel
