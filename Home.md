@@ -20,5 +20,4 @@ To read more information about PIMeval and PIMbench:
 For PIM simulator and benchmark developers:
 * [Contribution Guideline](Contribution-Guideline)
 * [PIMeval API Documentation](PIMeval-API-Documentation)
-* [PIMbench Developer Guide](PIMbench-Developer-Guide)
-* [PIMeval Developer Guide](PIMeval-Developer-Guide)
+* [Developer Guide](PIMbench-Developer-Guide)
