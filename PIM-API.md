@@ -4,10 +4,10 @@ PIMeval provides a single public header for PIM benchmark application developmen
 
 (more details to be added)
 
-## Data Types
+## Data Structure
 
 * `PimObjId`
-  * An integer ID representing an allocated PIM object.
+  * An integer value represents an allocated PIM object.
 * `PimDeviceEnum`
   * PIM architecture.
 * `PimAllocEnum`
@@ -20,7 +20,7 @@ PIMeval provides a single public header for PIM benchmark application developmen
 * `PimDeviceProperties`
   * PIM device properties.
 
-## Functional Simulation APIs
+## APIs
 
 ### PIM Device Management
 
