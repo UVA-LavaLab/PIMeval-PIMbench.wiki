@@ -5,7 +5,7 @@ Welcome to the PIMeval-PIMbench wiki!
 
 ## Overview
 
-PIMeval-PIMbench is a simulator framework and a benchmark suite designed for evaluating PIM (Processing-in-Memory) architectures. PIMeval simulator supports multiple PIM architectures and provides performance and energy modeling.
+PIMeval-PIMbench is a simulator framework and a benchmark suite designed for evaluating Processing-in-Memory (PIM) architectures. PIMeval simulator currently supports three different PIM architectures and provides performance and energy modeling.
 
 ## Navigation
 
