@@ -12,12 +12,12 @@ PIMeval-PIMbench is a simulator framework and a benchmark suite designed for eva
 To get started and run demos, please see:
 * [Getting Started](Getting-Started)
 
-To read more information about PIMeval and PIMbench:
-* [PIMeval Simulator](PIMeval-Simulator)
-* [PIMbench Application List](PIMbench-Application-List)
-* [PIM Architectures](PIM-Architectures)
-
 For PIM simulator and benchmark developers:
 * [Contribution Guideline](Contribution-Guideline)
 * [PIMeval API Documentation](PIMeval-API-Documentation)
 * [Developer Guide](PIMbench-Developer-Guide)
+
+To read more information about PIMeval and PIMbench:
+* [PIMeval Simulator](PIMeval-Simulator)
+* [PIMbench Application List](PIMbench-Application-List)
+* [PIM Architectures](PIM-Architectures)
