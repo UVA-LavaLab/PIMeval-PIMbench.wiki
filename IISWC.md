@@ -1,42 +1,95 @@
 # Reproducing The Results
-## Figure 6
-![Screenshot from 2024-09-24 17-29-38](https://github.com/user-attachments/assets/1d716f50-1763-4c3e-a54a-1dde19e71130)
 
 ## Figure 7
+
+The figure below illustrates the percentage of time spent in data movement latency, PIM kernel execution, and host execution for various architectures.
+
 ![Screenshot from 2024-09-24 17-30-12](https://github.com/user-attachments/assets/adec3730-5bab-4dd7-a5b0-30e66df30b52)
-The figure shows the percentage of time spent in data movement latency, PIM kernel execution and host execution.
-Following is an example to show how the bars for vector addition can be reproduced:
-1. `cd <PIMeval-PIMbench-dir>` 
-2. Run `make clean` & `make -j`
-3. `cd <PIMbench/vec-add/PIM/>`
-4. run `./vec-add.out -l 2035544320 -c -c ../../../configs/iiswc/PIMeval_BitSerial_Rank32.cfg`
-5. The terminal should produce following stats:
-```
-PIM-Info: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
-PIM-Info: Config: #ranks = 32, #bankPerRank = 128, #subarrayPerBank = 32, #rowsPerSubarray = 1024, #colsPerRow = 8192
-PIM-Info: Aggregate every two subarrays as a single core
-PIM-Info: Created PIM device with 65536 cores of 2048 rows and 8192 columns.
-PIM-Info: Created thread pool with 63 threads.
-----------------------------------------
-PIM Params:
-       	PIM Device Type Enum : PIM_FUNCTIONAL
-      	PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
- Rank, Bank, Subarray, Row, Col : 32, 128, 32, 1024, 8192
-        	Number of PIM Cores : 65536
-    	Number of Rows per Core : 2048
-    	Number of Cols per Core : 8192
-            	Typical Rank BW : 25.600000 GB/s
-              	Row Read (ns) : 28.500000
-             	Row Write (ns) : 43.500000
-                  	tCCD (ns) : 3.000000
-Data Copy Stats:
-                           	Host to Device : 16284354560 bytes
-                           	Device to Host : 8142177280 bytes
-                         	Device to Device : 0 bytes
-                          	TOTAL --------- : 24426531840 bytes  	27.769752 ms Estimated Runtime	1592.428655 mj Estimated Energy
-PIM Command Stats:
-                                  	PIM-CMD :    	CNT EstimatedRuntime(ms) EstimatedEnergyConsumption(mJ)
-                              	add.int32.v :      	1   	0.014028  	13.261247
-                          	TOTAL --------- :      	1   	0.014028  	13.261247
-----------------------------------------
-```
+
+To reproduce the bars for benchmarks that do not require host execution, follow these steps (shown for vector addition):
+
+1. Navigate to the directory of your cloned repository:
+   ```bash
+   cd <PIMeval-PIMbench-dir>
+   ```
+
+2. Clean previous builds and compile the project:
+   ```bash
+   make clean
+   make -j
+   ```
+
+3. Change to the directory containing the PIM vector addition benchmarks:
+   ```bash
+   cd <PIMbench/vec-add/PIM/>
+   ```
+
+4. Execute the benchmark for Bit-Serial architecture:
+   ```bash
+   ./vec-add.out -l 2035544320 -c ../../../configs/iiswc/PIMeval_BitSerial_Rank32.cfg
+   ```
+
+5. Upon successful execution, the terminal will output statistics similar to the following:
+
+   <img width="651" alt="Screenshot 2024-09-24 at 6 51 34 PM" src="https://github.com/user-attachments/assets/9102bd68-2ac1-4619-a420-af073996b058">
+
+6. Calculate the total runtime and percentages for data copy and PIM kernel execution (highlighted values) from the generated statistics:
+   - **Total Runtime**: Add the data copy and PIM kernel times (highlighted): `27.8 ms + 0.014 ms = 27.814 ms`.
+   - **Percentage Calculations**:
+     - Data Copy: `(27.8 ms / 27.814 ms) * 100 ≈ 99.95%`
+     - PIM Kernel: `(0.014 ms / 27.814 ms) * 100 ≈ 0.05%`
+
+7. Repeat steps 4–6 for Fulcrum and Bank-Level architectures by modifying the `-c` parameter:
+   - For Fulcrum:  
+     ```bash
+     ./vec-add.out -l 2035544320 -c ../../../configs/iiswc/PIMeval_Fulcrum_Rank32.cfg
+     ```
+   - For Bank-Level:  
+     ```bash
+     ./vec-add.out -l 2035544320 -c ../../../configs/iiswc/PIMeval_Bank_Rank32.cfg
+     ```
+To reproduce the bars for benchmark requiring host execution, follow these steps (shown for radix sort):
+
+1. Navigate to the directory of your cloned repository:
+   ```bash
+   cd <PIMeval-PIMbench-dir>
+   ```
+
+2. Clean previous builds and compile the project:
+   ```bash
+   make clean
+   make -j
+   ```
+
+3. Change to the directory containing the PIM vector addition benchmarks:
+   ```bash
+   cd <PIMbench/radix-sort/PIM/>
+   ```
+
+4. Execute the benchmark for Bit-Serial architecture:
+   ```bash
+   ./radix-sort.out -n 6710886 -c ../../../configs/iiswc/PIMeval_BitSerial_Rank32.cfg
+   ```
+
+5. Upon successful execution, the terminal will output statistics similar to the following:
+
+<img width="702" alt="Screenshot 2024-09-24 at 7 07 13 PM" src="https://github.com/user-attachments/assets/7ab3f288-f101-44a3-a32c-0cef2e0777de">
+
+6. Calculate the total runtime and percentages for data copy, PIM kernel execution and host execution (highlighted values) from the generated statistics:
+   - **Total Runtime**: Add the data copy, PIM kernel time and host runtime (highlighted): `1.22 ms + 9.5 ms + 1179.2 ms = 1189.92 ms`.
+   - **Percentage Calculations**:
+     - Data Copy: `(1.22 ms / 1189.92 ms) * 100 ≈ 0.1%`
+     - PIM Kernel: `(9.5 ms / 1189.92 ms) * 100 ≈ 0.8%`
+     - Host: `(1179.2 ms / 1189.92 ms) * 100 ≈ 99.1%`
+
+7. Repeat steps 4–6 for Fulcrum and Bank-Level architectures by modifying the `-c` parameter:
+   - For Fulcrum:  
+     ```bash
+     ./radix-sort.out -n 6710886 -c ../../../configs/iiswc/PIMeval_Fulcrum_Rank32.cfg
+     ```
+   - For Bank-Level:  
+     ```bash
+     ./radix-sort.out -n 6710886 -c ../../../configs/iiswc/PIMeval_Bank_Rank32.cfg
+     ```
+
+By following these steps, you will be able to reproduce the figures showing the breakdown of time spent in data movement latency, PIM kernel execution, and host execution.
