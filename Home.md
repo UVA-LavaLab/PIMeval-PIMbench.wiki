@@ -14,10 +14,9 @@ To get started and run demos, please see:
 
 For PIM simulator and benchmark developers:
 * [Contribution Guideline](Contribution-Guideline)
-* [PIMeval API Documentation](PIMeval-API-Documentation)
 * [Developer Guide](PIMbench-Developer-Guide)
 
 To read more information about PIMeval and PIMbench:
+* [PIM Architectures](PIM-Architectures)
 * [PIMeval Simulator](PIMeval-Simulator)
 * [PIMbench Application List](PIMbench-Application-List)
-* [PIM Architectures](PIM-Architectures)
