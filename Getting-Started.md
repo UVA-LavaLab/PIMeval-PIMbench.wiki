@@ -1,10 +1,8 @@
-# 📚 Getting Started
-
 This guide will help you set up your environment, install necessary dependencies, and run your first benchmark using our tool.
 
 ---
 
-## 🔍 Table of Contents
+## Table of Contents
 
 1. [System Requirements](#system-requirements)
 2. [Installation](#installation)
