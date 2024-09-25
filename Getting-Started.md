@@ -111,7 +111,7 @@ cd PIMeval-PIMbench
 
 Once the installation is complete, you can start using the simulator and running benchmarks. This section provides detailed instructions on how to build **PIMeval** and **PIMbench**, as well as how to execute the benchmarks.
 
-### 🔨 Building PIMeval & PIMbench Together
+### Building PIMeval & PIMbench Together
 
 To build both **PIMeval** and **PIMbench** simultaneously, follow these steps:
 
@@ -137,7 +137,7 @@ To build both **PIMeval** and **PIMbench** simultaneously, follow these steps:
 
     > **Tip:** Using the `-j` flag with `make` allows parallel compilation, significantly speeding up the build process on multi-core systems.
 
-### 🔨 Building PIMeval
+### Building PIMeval
 
 If you prefer to build **PIMeval** independently, follow these steps:
 
@@ -161,11 +161,11 @@ If you prefer to build **PIMeval** independently, follow these steps:
     make -j4
     ```
 
-### 🔨 Building PIMbench
+### Building PIMbench
 
 Before building **PIMbench**, ensure that **PIMeval** has been successfully built, as **PIMbench** depends on it.
 
-#### 🚀 Building All PIM Benchmarks
+#### Building All PIM Benchmarks
 
 To build all available benchmarks within **PIMbench**:
 
