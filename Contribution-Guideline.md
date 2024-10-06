@@ -1,5 +1,5 @@
 ### Release Management
-* Will create release tags once reaching stable milestones
+* A semantic release will be created at [this Release page](https://github.com/UVA-LavaLab/PIMeval-PIMbench/releases) once the repo reaches a stable milestone.
 
 
 ### Branch Management
@@ -21,6 +21,9 @@
   * Inconsistent indentation
   * Missing new line at the end of a file
 
+### Pre-commit testing
+* When modifying PIMeval infrastructure, please run below tests to make sure all PIMeval behavior changes are well captured:
+  * tests/test-functional/run-pre-commit-tests.sh
 
 ### Submitting A Pull Request (PR)
 * Before submitting a PR, ensure you have fetched the latest changes from the main branch and run `make clean` followed by `make` to build the entire project and verify that no existing functionality is broken.
