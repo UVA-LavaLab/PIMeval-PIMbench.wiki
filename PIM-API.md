@@ -61,57 +61,56 @@ PIMeval provides a single public header for PIM benchmark application developmen
 ### PIM Computation
 
 Arithmetic
-* `pimAdd`
-* `pimSub`
-* `pimMul`
-* `pimDiv`
-* `pimAbs`
-* `pimMin`
-* `pimMax`
-* `pimAddScalar`
-* `pimSubScalar`
-* `pimMulScalar`
-* `pimDivScalar`
-* `pimAbsScalar`
-* `pimMinScalar`
-* `pimMaxScalar`
+* `pimAdd` - `C[i] = A[i] + B[i]`
+* `pimSub` - `C[i] = A[i] - B[i]`
+* `pimMul` - `C[i] = A[i] * B[i]`
+* `pimDiv` - `C[i] = A[i] / B[i]`
+* `pimAbs` - `C[i] = abs(A[i])`
+* `pimMin` - `C[i] = min(A[i], B[i])`
+* `pimMax` - `C[i] = max(A[i], B[i])`
+* `pimAddScalar` - `C[i] = A[i] + scalar`
+* `pimSubScalar` - `C[i] = A[i] - scalar`
+* `pimMulScalar` - `C[i] = A[i] * scalar`
+* `pimDivScalar` - `C[i] = A[i] / scalar`
+* `pimMinScalar` - `C[i] = min(A[i], scalar)`
+* `pimMaxScalar` - `C[i] = max(A[i], scalar)`
 
 Bitwise
-* `pimAnd`
-* `pimOr`
-* `pimXor`
-* `pimXnor`
-* `pimAndScalar`
-* `pimOrScalar`
-* `pimXorScalar`
-* `pimXnorScalar`
-* `pimShiftBitsRight`
-* `pimShiftBitsLeft`
-* `pimPopCount`
+* `pimAnd` - `C[i] = A[i] & B[i]`
+* `pimOr` - `C[i] = A[i] | B[i]`
+* `pimXor` - `C[i] = A[i] ^ B[i]`
+* `pimXnor` - `C[i] = ~(A[i] ^ B[i])`
+* `pimAndScalar` - `C[i] = A[i] & scalar`
+* `pimOrScalar` - `C[i] = A[i] | scalar`
+* `pimXorScalar` - `C[i] = A[i] ^ scalar`
+* `pimXnorScalar` - `C[i] = ~(A[i] ^ scalar)`
+* `pimShiftBitsRight` - `C[i] = A[i] >> shiftAmount`
+* `pimShiftBitsLeft` - `C[i] = A[i] << shiftAmount`
+* `pimPopCount` - `C[i] = popcount(A[i])`
 
 Relational
-* `pimGT`
-* `pimLT`
-* `pimEQ`
-* `pimGTScalar`
-* `pimLTScalar`
-* `pimEQScalar`
+* `pimGT` - `C[i] = A[i] > B[i]`
+* `pimLT` - `C[i] = A[i] < B[i]`
+* `pimEQ` - `C[i] = A[i] == B[i]`
+* `pimGTScalar` - `C[i] = A[i] > scalar`
+* `pimLTScalar` - `C[i] = A[i] < scalar`
+* `pimEQScalar` - `C[i] = A[i] == scalar`
 
 Reduction sum
-* `pimRedSumInt`
-* `pimRedSumUInt`
-* `pimRedSumRangedInt`
-* `pimRedSumRangedUInt`
+* `pimRedSumInt` - `result = sum of all elements in A`
+* `pimRedSumUInt` - `result = sum of all elements in A`
+* `pimRedSumRangedInt` - `result = sum of elements of a range in A`
+* `pimRedSumRangedUInt` - `result = sum of elements of a range in A`
 
 Broadcast
-* `pimBroadcastInt`
-* `pimBroadcastUInt`
+* `pimBroadcastInt` - `C[i] = scalar`
+* `pimBroadcastUInt` - `C[i] = scalar`
 
 Element-wise shift/rotate
-* `pimRotateElementsRight`
-* `pimRotateElementsLeft`
-* `pimShiftElementsRight`
-* `pimShiftElementsLeft`
+* `pimRotateElementsRight` - `In place, A[i] = A[i - 1], A.first = A.last`
+* `pimRotateElementsLeft` - `In place, A[i] = A[i + 1], A.last = A.first`
+* `pimShiftElementsRight` - `In place, A[i] = A[i - 1]`
+* `pimShiftElementsLeft` - `In place, A[i] = A[i + 1]`
 
 ## Micro-ops Simulation APIs
 
