@@ -1,4 +1,4 @@
-# For General Code Development
+## General Code Development
 
 ### Code Format
 * Google C++ Style Guide: https://google.github.io/styleguide/cppguide.html
@@ -44,7 +44,7 @@
 ### Github Tips
 * Code conflict merging is common and important. When seeing a code conflict, please make sure to merge code properly without breaking others' work.
 
-# PIMeval
+## PIMeval
 
-# PIMbench
+## PIMbench
 
