@@ -12,9 +12,11 @@
   * Missing new line at the end of a file
 
 ### Cross Platform Support
-* OpenMP
-* Warning for "%llu" with uint64_t
-* OS specific headers
+* Tested platforms: Linux and OSX
+* Some details
+  * Guard OpenMP dependent code with USE_OPENMP. `#pragma` is fine.
+  * Printf uint64_t with "%llu" triggers warnings in Linux 
+  * Avoid using OS specific headers such as `<immintrin.h>`
 
 ### Submitting A Pull Request (PR)
 * Before submitting a PR, ensure you have fetched the latest changes from the main branch and run `make clean` followed by `make` to build the entire project and verify that no existing functionality is broken.
