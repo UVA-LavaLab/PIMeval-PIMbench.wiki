@@ -56,7 +56,7 @@ PIMeval provides a single public header for PIM benchmark application developmen
 * `pimCopyDeviceToHost`
   * Copy data from PIM memory space to CPU memory space.
 * `pimCopyDeviceToDevice`
-  * COpy data between two associated PIM objects.
+  * Copy data between two associated PIM objects.
 
 ### PIM Computation
 
